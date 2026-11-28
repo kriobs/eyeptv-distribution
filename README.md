@@ -11,7 +11,7 @@ EYE-PTV est un lecteur IPTV pour Fire TV Stick et Android TV. Il ne contient auc
 
    `https://github.com/kriobs/eyeptv-distribution/releases/latest/download/eyeptv.apk`
 
-4. Ouvre EYE-PTV : un **code d'appareil** s'affiche (par exemple `7K3P-Q2MX`). Envoie-le à Nabs.
+4. Ouvre EYE-PTV : tu as **24 h d'essai gratuit**. Pour continuer ensuite, un **code d'appareil** s'affiche (par exemple `7K3P-Q2MX`). Envoie-le à Nabs.
 5. Une fois l'appareil activé, l'appli s'ouvre toute seule (ou appuie sur **Réessayer**), puis entre tes codes Xtream ou ton lien M3U. L'activation n'expire pas.
 
 ## Mettre à jour
