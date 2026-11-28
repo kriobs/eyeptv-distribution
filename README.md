@@ -17,3 +17,7 @@ EYE-PTV est un lecteur IPTV pour Fire TV Stick et Android TV. Il ne contient auc
 ## Mettre à jour
 
 Refais l'étape 3 : la nouvelle version s'installe par-dessus, tes réglages sont conservés.
+
+## Durée d'accès
+
+Chaque appareil peut avoir une date de fin. Elle s'affiche dans EYE-PTV > Paramètres > À propos (« Accès valable »). Elle s'applique même sans internet ; pour la prolonger, contacte Nabs.
