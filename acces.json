@@ -1,5 +1,7 @@
 {
   "minVersion": 0,
   "message": "",
-  "devices": {}
+  "devices": {
+    "FBRZ-8BJS": { "name": "Nabs, Fire Stick salon (192.168.2.168)", "status": "ok" }
+  }
 }
