@@ -7,7 +7,7 @@ EYE-PTV est un lecteur IPTV pour Fire TV Stick et Android TV. Il ne contient auc
 1. Sur le Fire Stick, installe l'appli **Downloader** (Appstore Amazon, gratuite).
 2. Paramètres > Ma Fire TV > Options pour les développeurs > **Installer des applis inconnues** : active **Downloader**.
    (Si « Options pour les développeurs » n'apparaît pas : Paramètres > Ma Fire TV > À propos, appuie 7 fois sur le nom de l'appareil.)
-3. Ouvre Downloader et tape l'adresse ci-dessous (ou le code donné par Nabs), puis **Installer** :
+3. Ouvre Downloader et tape le code **3698648** (ou l'adresse ci-dessous), puis **Installer** :
 
    `https://github.com/kriobs/eyeptv-distribution/releases/latest/download/eyeptv.apk`
 
