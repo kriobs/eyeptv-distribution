@@ -16,6 +16,10 @@
       "name": "Karim",
       "status": "ok",
       "until": "2027-11-28"
+    },
+    "L78H-YYHD": {
+      "name": "Émulateur test (Mac de Nabs)",
+      "status": "ok"
     }
   }
 }
