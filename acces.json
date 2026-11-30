@@ -20,6 +20,11 @@
     "L78H-YYHD": {
       "name": "Émulateur test (Mac de Nabs)",
       "status": "ok"
+    },
+    "K2WX-MMNY": {
+      "name": "Moncef2",
+      "status": "ok",
+      "until": "2027-11-30"
     }
   }
 }
