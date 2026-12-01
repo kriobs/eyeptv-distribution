@@ -34,6 +34,11 @@
       "name": "Simo",
       "status": "ok",
       "until": "2027-12-01"
+    },
+    "NZHS-33HZ": {
+      "name": "Mous",
+      "status": "ok",
+      "until": "2027-12-01"
     }
   }
 }
